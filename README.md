@@ -1,30 +1,43 @@
 # Audio Battle Royale
 
-An audio-first battle royale game for Android. It is built to be played with sound: voice lines, weapon swaps, weather, and a closing zone alarm tell you what is happening around you.
+An audio-first battle royale for Android that you play by sound: voices, gunfire, footsteps and a closing-zone alarm tell you what is happening, so you never need to look at the screen. It is made for blind and low-vision players, and for anyone who would rather play with headphones than with a screen.
 
-- App name: Audio Battle Royale
-- Package: com.example.audiobattleroyale
-- Platform: Android (APK)
+**Install:** download `audio-battle-royale.apk` (34 MB) from the [Releases page](https://github.com/kalesh7742335076-boop/audio-battle-royale/releases/latest), open it on your phone, and allow "install unknown apps" when Android asks. It needs Android 8.0 or newer.
+
+## What you hear
+
+- **Heroes with their own voices.** Hero characters have their own voice lines, so you can tell who you are up against.
+- **Weapons and gear announce themselves.** Picking up, swapping and reloading a weapon have their own sounds, as do armour breaking, medkits, airdrops, revives and planted mines. The build includes rifles, SMGs, a sniper, a shotgun, a minigun, a crossbow, grenades and a rocket launcher.
+- **Position cues.** Footsteps, doors, stairs, bushes, vehicles and a radar ping tell you what is around you.
+- **Weather and the zone.** Rain, wind and the closing-zone alarm carry the shape of the match.
+- **Kills and streaks.** Kill, double kill, triple kill, killing-spree and finisher lines are spoken.
+- **Voice input and vibration.** The microphone permission (RECORD_AUDIO) is used for voice input, and vibration gives a physical cue for hits.
+- **Hindi and Hinglish voice packs** ship alongside the English lines.
 
 ## What it needs
 
-- An Android phone.
+- An Android phone running Android 8.0 (API 26) or newer.
 - Headphones are recommended, since the game is driven by sound.
 - Microphone permission (RECORD_AUDIO) for voice input.
 - Internet access, notifications and vibration permissions.
 
 ## How to install
 
-1. Open the Releases page of this repository and download the latest `audio-battle-royale.apk` (about 34 MB).
-2. Optional: check the file with SHA-256. The expected value is listed in the release notes.
+1. Open the [Releases page](https://github.com/kalesh7742335076-boop/audio-battle-royale/releases/latest) and download `audio-battle-royale.apk` (34,050,997 bytes).
+2. Optional: check the SHA-256 before installing. The release notes list the expected value, `ca1a62f3b665f0fbc03942563349ff3ab4580c749d51be53a2be325027ca3413`.
 3. On your phone, allow installing apps from your browser or file manager (Settings, Install unknown apps).
 4. Open the downloaded APK and tap Install.
 5. Open Audio Battle Royale and allow the microphone permission when asked.
 
-## Note
+## Signing
 
-This build is shared as a direct APK download, not from the Play Store. The APK is signed with v2 and v3 signatures and installs normally on Android 7.0 and newer. It has no v1/JAR signature, so it will not install on Android 6.0 or older. Installing from outside the Play Store requires allowing "install unknown apps" for the browser or file manager used.
+This is a direct APK download, not a Play Store release. The APK is signed with v2 and v3 signatures and has no v1/JAR signature. Its minimum Android version is 8.0 (API 26), so it installs on Android 8.0 and newer and will not install on Android 7.1 or older. Installing from outside the Play Store requires allowing "install unknown apps" for the browser or file manager you use.
 
-## Feedback
+## Reporting a problem
 
-Open an issue on this repository with bugs or ideas.
+Open an [issue](https://github.com/kalesh7742335076-boop/audio-battle-royale/issues/new) and include:
+- what happened, and what you heard or expected to hear at that moment;
+- your phone model and Android version;
+- the app version, v1.0.0.
+
+A clear description of the sound is more useful than a screenshot.
