@@ -23,7 +23,7 @@ An audio-first battle royale game for Android. It is built to be played with sou
 
 ## Note
 
-This build is shared as a direct APK download, not from the Play Store. If Android refuses to install it, the APK may still need to be signed. Please open an issue and say which phone and Android version you have.
+This build is shared as a direct APK download, not from the Play Store. The APK is signed with v2 and v3 signatures and installs normally on Android 7.0 and newer. It has no v1/JAR signature, so it will not install on Android 6.0 or older. Installing from outside the Play Store requires allowing "install unknown apps" for the browser or file manager used.
 
 ## Feedback
 
