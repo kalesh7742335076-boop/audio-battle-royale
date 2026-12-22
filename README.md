@@ -9,6 +9,8 @@ It is free to play, with a short free trial of Alpha Premium, the optional membe
 - **Free spins.** The Lucky Spin Wheel in the Store gives 2 free spins every 24 hours, and one of its prizes is a 24-hour Alpha Premium pass.
 - **Paid.** ₹30 for 30 days, or a ₹69 lifetime badge. Either one is requested inside the game and the purchase is completed over WhatsApp. There is no Google Play billing.
 
+Right now only a small number of testers are testing the game, and I am working on it every day.
+
 Audio Battle Royale is developed by Kalpesh Kumar, with Akshay Saini.
 
 The v3.17 release was published from Kalpesh Kumar's own account only.
