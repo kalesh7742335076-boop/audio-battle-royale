@@ -36,8 +36,8 @@ Contact: +91 77423 35076 on WhatsApp or for calls, and kalpeshmorya888@gmail.com
 
 ## How to install
 
-1. Open the [Releases page](https://github.com/kalesh7742335076-boop/audio-battle-royale/releases/latest) and download `audio-battle-royale.apk` (34,050,997 bytes).
-2. Optional: check the SHA-256 before installing. The release notes list the expected value, `ca1a62f3b665f0fbc03942563349ff3ab4580c749d51be53a2be325027ca3413`.
+1. Open the [Releases page](https://github.com/kalesh7742335076-boop/audio-battle-royale/releases/latest) and download [AudioBattleRoyale-v3.17-F-code37-apksigner.apk](https://github.com/kalesh7742335076-boop/audio-battle-royale/releases/download/v3.17/AudioBattleRoyale-v3.17-F-code37-apksigner.apk) (26144322 bytes).
+2. Optional: check the SHA-256 of the v3.17 APK: `3233bf38a14862099cca30b96177408c158e715db5255f2a62c085bd87ddacf1`.
 3. On your phone, allow installing apps from your browser or file manager (Settings, Install unknown apps).
 4. Open the downloaded APK and tap Install.
 5. Open Audio Battle Royale and allow the microphone permission when asked.
