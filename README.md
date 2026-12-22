@@ -13,7 +13,7 @@ Audio Battle Royale is developed by Kalpesh Kumar, with Akshay Saini.
 
 The v3.17 release was published from Kalpesh Kumar's own account only.
 
-Contact: +91 77423 35076 on WhatsApp or for calls, and kalpeshmorya888@gmail.com for support.
+Contact: +91 77423 35076 on WhatsApp or for calls, and kalesh7742335076@gmail.com for support.
 
 **Install:** download the newest build, [Audio Battle Royale v3.17 APK](https://github.com/kalesh7742335076-boop/audio-battle-royale/releases/download/v3.17/AudioBattleRoyale-v3.17-F-code37-apksigner.apk). The package name changed, so it installs as a separate app from the old one. Open it on your phone, and allow 'install unknown apps' when Android asks. It needs Android 8.0 or newer.
 
