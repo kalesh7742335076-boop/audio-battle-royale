@@ -11,7 +11,11 @@ It is free to play, with a short free trial of Alpha Premium, the optional membe
 
 Audio Battle Royale is developed by Kalpesh Kumar, with Akshay Saini.
 
-**Install:** download `audio-battle-royale.apk` (34 MB) from the [Releases page](https://github.com/kalesh7742335076-boop/audio-battle-royale/releases/latest), open it on your phone, and allow "install unknown apps" when Android asks. It needs Android 8.0 or newer.
+The v3.17 release was published from Kalpesh Kumar's own account only.
+
+Contact: +91 77423 35076 on WhatsApp or for calls, and kalpeshmorya888@gmail.com for support.
+
+**Install:** download the newest build, [Audio Battle Royale v3.17 APK](https://github.com/kalesh7742335076-boop/audio-battle-royale/releases/download/v3.17/AudioBattleRoyale-v3.17-F-code37-apksigner.apk). The package name changed, so it installs as a separate app from the old one. Open it on your phone, and allow 'install unknown apps' when Android asks. It needs Android 8.0 or newer.
 
 ## What you hear
 
@@ -47,6 +51,6 @@ This is a direct APK download, not a Play Store release. The APK is signed with 
 Open an [issue](https://github.com/kalesh7742335076-boop/audio-battle-royale/issues/new) and include:
 - what happened, and what you heard or expected to hear at that moment;
 - your phone model and Android version;
-- the app version, v1.0.0.
+- the app version, 3.17.
 
 A clear description of the sound is more useful than a screenshot.
