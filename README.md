@@ -15,6 +15,8 @@ The v3.17 release was published from Kalpesh Kumar's own account only.
 
 Contact: +91 77423 35076 on WhatsApp or for calls, and kalesh7742335076@gmail.com for support.
 
+Found a problem, or have a suggestion? Tell us here: https://docs.google.com/forms/d/e/1FAIpQLSfF9pmtxvkWcYZTKt4FllFm0BWnix2lEmkp15puaJDugerQGw/viewform
+
 **Install:** download the newest build, [Audio Battle Royale v3.17 APK](https://github.com/kalesh7742335076-boop/audio-battle-royale/releases/download/v3.17/AudioBattleRoyale-v3.17-F-code37-apksigner.apk). The package name changed, so it installs as a separate app from the old one. Open it on your phone, and allow 'install unknown apps' when Android asks. It needs Android 8.0 or newer.
 
 ## What you hear
