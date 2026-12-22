@@ -28,7 +28,7 @@ Found a bug? Open an issue: https://github.com/kalesh7742335076-boop/audio-battl
 - **Weather and the zone.** Rain, wind and the closing-zone alarm carry the shape of the match.
 - **Kills and streaks.** Kill, double kill, triple kill, killing-spree and finisher lines are spoken.
 - **Voice input and vibration.** The microphone permission (RECORD_AUDIO) is used for voice input, and vibration gives a physical cue for hits.
-- **Hindi and Hinglish voice packs** ship alongside the English lines.
+- Interface in 9 languages: English, Hindi, Bengali, Gujarati, Kannada, Marathi, Punjabi, Tamil and Telugu. Commentary uses your phone's text-to-speech in the language you pick, and Hindi voice packs ship with the game.
 
 ## What it needs
 
@@ -40,7 +40,7 @@ Found a bug? Open an issue: https://github.com/kalesh7742335076-boop/audio-battl
 ## How to install
 
 1. Open the [Releases page](https://github.com/kalesh7742335076-boop/audio-battle-royale/releases/latest) and download [AudioBattleRoyale-v3.17-F-code37-apksigner.apk](https://github.com/kalesh7742335076-boop/audio-battle-royale/releases/download/v3.17/AudioBattleRoyale-v3.17-F-code37-apksigner.apk) (26144322 bytes).
-2. Optional: check the SHA-256 of the v3.17 APK: `3233bf38a14862099cca30b96177408c158e715db5255f2a62c085bd87ddacf1`.
+2. Optional: check the SHA-256 of the v3.17 APK: \`3233bf38a14862099cca30b96177408c158e715db5255f2a62c085bd87ddacf1\`.
 3. On your phone, allow installing apps from your browser or file manager (Settings, Install unknown apps).
 4. Open the downloaded APK and tap Install.
 5. Open Audio Battle Royale and allow the microphone permission when asked.
@@ -57,3 +57,4 @@ Open an [issue](https://github.com/kalesh7742335076-boop/audio-battle-royale/iss
 - the app version, 3.17.
 
 A clear description of the sound is more useful than a screenshot.
+
