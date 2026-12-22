@@ -4,10 +4,10 @@
 
 An audio-first battle royale for Android that you play by sound: voices, gunfire, footsteps and a closing-zone alarm tell you what is happening, so you never need to look at the screen. It is made for blind and low-vision players, and for anyone who would rather play with headphones than with a screen. It runs on Android 8.0 and newer.
 
-It is free to play, with a short free trial of Alpha Premium, the optional membership. There are two ways to get it:
+It is free to play, with a 5-day free trial of Alpha Premium, the optional membership. There are two ways to get it:
 
 - **Free spins.** The Lucky Spin Wheel in the Store gives 2 free spins every 24 hours, and one of its prizes is a 24-hour Alpha Premium pass.
-- **Paid.** ₹30 for 30 days, or a ₹69 lifetime badge. Either one is requested inside the game and the purchase is completed over WhatsApp. There is no Google Play billing.
+- **Paid.** ₹30 for 30 days of Alpha Premium, or a ₹69 Lifetime Verification Badge (a permanent verified tick and name lock, not a membership). Either one is requested inside the game and the purchase is completed over WhatsApp. There is no Google Play billing.
 
 Right now only a small number of testers are testing the game, and I am working on it every day.
 
