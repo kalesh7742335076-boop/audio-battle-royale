@@ -4,7 +4,7 @@
 
 An audio-first battle royale for Android that you play by sound: voices, gunfire, footsteps and a closing-zone alarm tell you what is happening, so you never need to look at the screen. It is made for blind and low-vision players, and for anyone who would rather play with headphones than with a screen. It runs on Android 8.0 and newer.
 
-It is free to play, with a short free trial. Alpha Premium is the optional membership, and there are two ways to get it:
+It is free to play, with a short free trial of Alpha Premium, the optional membership. There are two ways to get it:
 
 - **Free spins.** The Lucky Spin Wheel in the Store gives 2 free spins every 24 hours, and one of its prizes is a 24-hour Alpha Premium pass.
 - **Paid.** ₹30 for 30 days, or a ₹69 lifetime badge. Either one is requested inside the game and the purchase is completed over WhatsApp. There is no Google Play billing.
@@ -50,4 +50,3 @@ Open an [issue](https://github.com/kalesh7742335076-boop/audio-battle-royale/iss
 - the app version, v1.0.0.
 
 A clear description of the sound is more useful than a screenshot.
-
