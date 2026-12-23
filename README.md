@@ -11,7 +11,7 @@ It is free to play, with a 5-day free trial of Alpha Premium, the optional membe
 
 Right now only a small number of testers are testing the game, and I am working on it every day.
 
-Audio Battle Royale is developed by Kalpesh Kumar, with Akshay Saini.
+Developed by Akshay Saini. Published by Kalpesh Kumar.
 
 The v3.17 release was published from Kalpesh Kumar's own account only.
 
