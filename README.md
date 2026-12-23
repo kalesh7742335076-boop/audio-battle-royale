@@ -12,7 +12,7 @@ Developed by Akshay Saini. Published by Kalpesh Kumar.
 
 The v3.17 release was published from Kalpesh Kumar's own account only.
 
-Contact: +91 77423 35076 on WhatsApp or for calls, and kalesh7742335076@gmail.com for support.
+Support: kalesh7742335076@gmail.com, WhatsApp and calls: +91 77423 35076
 
 Found a problem, or have a suggestion? Tell us here: https://docs.google.com/forms/d/e/1FAIpQLSfF9pmtxvkWcYZTKt4FllFm0BWnix2lEmkp15puaJDugerQGw/viewform
 Found a bug? Open an issue: https://github.com/kalesh7742335076-boop/audio-battle-royale/issues
@@ -49,6 +49,7 @@ Store
 ## Price and purchases
 
 - The game is free to play, and it does have optional purchases. Alpha Premium is ₹30 for 30 days. The ₹69 Lifetime Verification Badge is a lifetime verification, not a membership and not a premium plan.
+- New players also get a 5-day Alpha Premium trial automatically, once per account.
 - Both are requested inside the game and completed over WhatsApp, not through Google Play.
 - Players outside India can buy an India INR gift card from Amazon Pay or Google Play India, Dundle, Eneba, G2A or SEAGM and redeem it in the game.
 
