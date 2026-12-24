@@ -6,7 +6,7 @@ An audio-first battle royale for Android that you play by sound: voices, gunfire
 
 The current version is 12.2. It is free to play, and it does have optional purchases.
 
-More than 150 players are playing Audio Battle Royale, and it has been running continuously.
+More than 150 players are playing Audio Battle Royale, and development is ongoing.
 
 Developed by Akshay Saini. Published by Kalpesh Kumar.
 
