@@ -4,7 +4,7 @@
 
 An audio-first battle royale for Android that you play by sound: voices, gunfire, footsteps and a closing-zone alarm tell you what is happening, so you never need to look at the screen. It is made for blind and low-vision players, and for anyone who would rather play with headphones than with a screen. It runs on Android 8.0 and newer.
 
-The current version is 12.2. It is free to play, and it does have optional purchases.
+The current version is 12.5. It is free to play, and it does have optional purchases.
 
 More than 150 players are playing Audio Battle Royale, and development is ongoing.
 
@@ -12,39 +12,33 @@ Developed by Akshay Saini. Published by Kalpesh Kumar.
 
 The v3.17 release was published from Kalpesh Kumar's own account only.
 
-Support: kalesh7742335076@gmail.com, WhatsApp and calls: +91 77423 35076
+Support: kalesh7742335076@gmail.com, WhatsApp messages and voice notes: +91 77423 35076
 
 Found a problem, or have a suggestion? Tell us here: https://docs.google.com/forms/d/e/1FAIpQLSfF9pmtxvkWcYZTKt4FllFm0BWnix2lEmkp15puaJDugerQGw/viewform
 Found a bug? Open an issue: https://github.com/kalesh7742335076-boop/audio-battle-royale/issues
 
-## What's new in 12.2
+## What's new in 12.5
 
 New in this version:
 
-Account recovery
-- One-time recovery code: a 24-hour, single-use code that lets a player restore their full progress on a new phone.
-- Transfer your whole account to a new ID, and copy a backup JSON you can keep yourself.
+Voice Chat Rooms
+- Live voice chat with friends inside the game: create a room, join it, and talk while you play.
+- Microphone on and off, and host controls to remove or ban someone from a room.
+- Sounds for joining, knocking at the door, locking the room, and leaving, so you always know what happened.
 
-Clearer sound and callouts
-- New sounds: glue wall hit, crack and shatter; item drop and item pickup; landing; "resources here"; incoming footsteps; clutch rush; title unlock; air blast; air siren; M79 grenade launcher.
-- New positional callouts: "Items here", "Enemies here", "Footsteps on", "Nearest enemy", and sector and zone names as you move.
+New season and ranks
+- A new season has started, with a soft rank reset, Rank RP on screen, and crown badges.
 
-Combat
-- Your glue wall now has its own HP, blocks grenades and landmines, and you hear it crack before it shatters.
-- New decoy: Sound Illusion makes enemy shots hit a decoy, and a jammer can scramble your radar.
-- Mason's Armor Forge can shatter enemy cover.
-- Drop and share items with teammates from a new drop menu.
+Matches
+- 1v1 custom matches now ask you to pick Fighter 1 and Fighter 2, so the same player cannot be on both sides.
+- If a 1v1 starts while you are in a room, you leave it cleanly with a clear message.
 
-Practice
-- Unlimited supplies toggle in practice, with no rank and no coins counted.
+Accessibility
+- With TalkBack on, the game now suggests Button Mode, which is easier to use with a screen reader.
+- New air siren sound.
 
-Support and help
-- Official A-to-Z user guide inside the app, ten chapters from login to ranks.
-- Errors & Logs panel, so you can copy what went wrong and send it to support.
-- Customer Care and Developer Support buttons that open WhatsApp directly.
-
-Store
-- New packs: 100 Days Alpha Pass, Lifetime Verification with 30 or 120 Days Alpha Pass, Alpha Long Pack, International Combo Pack and Ultimate VIP Pack.
+Support
+- Support is now over messages and voice notes only, not calls.
 
 ## Price and purchases
 
@@ -62,8 +56,8 @@ Nine languages: English, हिन्दी, मराठी, ગુજરાત
 
 ## How to install
 
-1. Open the [v12.2 release](https://github.com/kalesh7742335076-boop/audio-battle-royale/releases/tag/v12.2) and download [AudioBattleRoyale-12.2.apk](https://github.com/kalesh7742335076-boop/audio-battle-royale/releases/download/v12.2/AudioBattleRoyale-12.2.apk) (40270695 bytes).
-2. Optional: check the SHA-256 of the 12.2 APK: `c1f4c0d8038e603d6d73250f19e655916433d194a9c0beb1e284d342cc4eaa15`.
+1. Open the [v12.5 release](https://github.com/kalesh7742335076-boop/audio-battle-royale/releases/tag/v12.5) and download [AudioBattleRoyale-12.5.apk](https://github.com/kalesh7742335076-boop/audio-battle-royale/releases/download/v12.5/AudioBattleRoyale-12.5.apk) (40804009 bytes).
+2. Optional: check the SHA-256 of the 12.5 APK: `b6643e674eeb283fd930b69e686db8d9cc2ea35e4fac090a31f26ddf5e488d20`.
 3. On your phone, allow installing apps from your browser or file manager (Settings, Install unknown apps).
 4. Open the downloaded APK and tap Install.
 5. Open Audio Battle Royale and allow the microphone permission when asked.
@@ -86,6 +80,6 @@ This is a direct APK download, not a Play Store release. The APK is signed with 
 Open an [issue](https://github.com/kalesh7742335076-boop/audio-battle-royale/issues/new) and include:
 - what happened, and what you heard or expected to hear at that moment;
 - your phone model and Android version;
-- the app version, 12.2.
+- the app version, 12.5.
 
 A clear description of the sound is more useful than a screenshot.
