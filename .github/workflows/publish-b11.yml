@@ -23,7 +23,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
-          body=$(printf 'Audio Battle Royale 12.6 build 11\n\n- ABR-v12.6-b11.apk: 43,077,962 bytes, SHA-256 dab61020fb5fa4c3998750c553cfeb5c9b93ebcd8a671d85265945531c7308db\n- version.json: 777 bytes, versionCode 11, versionName 12.6\n')
+          body=$(printf "What's new\n\nBuild 26 is out! Two new guns — Hydrogen Blaster and Ice gun. Revive is fixed, plus stability improvements, a new AI support chatbot, and updated legal info. Update now from the support page.\n")
           payload=$(jq -n --arg b "$body" '{tag_name:"b11",target_commitish:"main",name:"Audio Battle Royale 12.6 build 11",body:$b,draft:false,prerelease:false,make_latest:"true"}')
           resp=$(curl -sS -X POST -H "Authorization: Bearer ${GH_TOKEN}" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/${GITHUB_REPOSITORY}/releases" -d "$payload")
           echo "$resp" | jq '{id,tag_name,name,html_url,message}'
