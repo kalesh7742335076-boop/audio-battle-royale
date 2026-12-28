@@ -1,0 +1,32 @@
+name: publish-b9
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch and verify files
+        run: |
+          set -euo pipefail
+          curl -fsSL --retry 3 -o ABR-v12.6-b9.apk "https://abr-updates.saini8571913560.workers.dev/apk/ABR-v12.6-b9.apk"
+          curl -fsSL --retry 3 -o version.json "https://abr-updates.saini8571913560.workers.dev/version.json"
+          echo "5775f53c470da1343fea23a1726dbbfc8bd0d07682288ba04874b64d5679cc77  ABR-v12.6-b9.apk" | sha256sum -c -
+          echo "a90c2f0c2fc1d2dbdfdf6146d7008d6e3b8cf410ba7a848c1d4bc940ef59e9a7  version.json" | sha256sum -c -
+          stat -c "%s %n" ABR-v12.6-b9.apk version.json
+      - name: Create release and upload assets
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          API="https://api.github.com/repos/${GITHUB_REPOSITORY}"
+          resp=$(curl -sS -X POST -H "Authorization: Bearer ${GH_TOKEN}" -H "Accept: application/vnd.github+json" "${API}/releases" -d '{"tag_name":"b9","target_commitish":"main","name":"Audio Battle Royale 12.6 build 9","body":"","draft":false,"prerelease":false,"make_latest":"true"}')
+          echo "$resp" | jq '{id,tag_name,name,html_url,message}'
+          rid=$(echo "$resp" | jq -er .id)
+          up="https://uploads.github.com/repos/${GITHUB_REPOSITORY}/releases/${rid}/assets"
+          curl -sS -X POST -H "Authorization: Bearer ${GH_TOKEN}" -H "Content-Type: application/vnd.android.package-archive" --data-binary @ABR-v12.6-b9.apk "${up}?name=ABR-v12.6-b9.apk" | jq '{name,size,state,browser_download_url}'
+          curl -sS -X POST -H "Authorization: Bearer ${GH_TOKEN}" -H "Content-Type: application/json" --data-binary @version.json "${up}?name=version.json" | jq '{name,size,state,browser_download_url}'
